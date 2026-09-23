@@ -353,6 +353,7 @@ I maintain this page as a personal reference of interesting Clojure related info
 
 
 ### Clojure Basics
+* [Intro to Clojure Workshop (Sept 2026) - Christoph Neumann](https://www.youtube.com/watch?v=KwM1c7vb-fg)
 * [Clojure for Java Programmers Part 1 - Rich Hickey](https://www.youtube.com/watch?v=P76Vbsk_3J0)
 * [Clojure for Java Programmers Part 2 - Rich Hickey](https://www.youtube.com/watch?v=hb3rurFxrZ8)
 * [Clojure for Lisp Programmers Part 1 - Rich Hickey](https://www.youtube.com/watch?v=cPNkH-7PRTk)
