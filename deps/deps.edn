@@ -47,6 +47,7 @@
            :1.11 {:override-deps {org.clojure/clojure {:mvn/version "1.11.4"}}}
            :1.12 {:override-deps {org.clojure/clojure {:mvn/version "1.12.0"}}}
            :1.12.0 {:override-deps {org.clojure/clojure {:mvn/version "1.12.0"}}}
+           :1.12.8 {:override-deps {org.clojure/clojure {:mvn/version "1.12.8"}}}
            :master {:override-deps {org.clojure/clojure {:mvn/version "1.12.0-master-SNAPSHOT"}}}
 
            :deps {:extra-deps {org.clojure/tools.deps {:mvn/version "0.18.1308"}}}

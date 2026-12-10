@@ -238,7 +238,9 @@ false
 ; Symbols
 ;
 ;x
-;(def x 1)
+(def x 1)
+;x
+;(inc x)
 ;x
 
 ; symbols are used to name values (alias)
@@ -278,7 +280,7 @@ false
 ;;;
 ;
 ; List
-; (1 2 3 4)
+;(1 2 3 4)
 
 ; 1 is no function
 
@@ -316,7 +318,7 @@ false
 
 #{1 2 3 4}
 
-; #{1 2 2 3 3 3 4 4 4 4}
+;#{1 2 2 3 3 3 4 4 4 4}
 
 (contains? #{1 2 3 4} 2)
 (contains? #{1 2 3 4} 5)
@@ -369,6 +371,15 @@ false
  :lastname "Brown"
  :age 10
  :friends #{"Linus" "Peppermint Patty"}}
+
+(def m {:firstname "Charlie"
+        :lastname "Brown"
+        :age 10
+        :friends #{"Linus" "Peppermint Patty"}}
+)
+
+(m :firstname)
+(:firstname m)
 
 ; vectors, maps and sets used as literals to define data
 ; no classes, constructors, setters needed
@@ -589,16 +600,16 @@ false
 
 (fib 2)
 (fib 10)
-;(fib 25)
+(fib 25)
 
 (time (fib 2))
 (time (fib 10))
-;(time (fib 33))
+(time (fib 33))
 
-;(def fib (memoize fib))
+(def fib (memoize fib))
 
-;(time (fib 33))
-;(time (fib 80))
+(time (fib 33))
+(time (fib 80))
 
 ; meoize caches the calls to fib per input parameter
 ; nevertheless implementing fib recursively is not a good idea
@@ -670,7 +681,7 @@ false
 ; quote with '`', unquote with '~'
 
 (/ 1 2)
-;(/ 1 0)
+(/ 1 0)
 
 (defn reciproc [x]
   (do-if (not= 0 x)
